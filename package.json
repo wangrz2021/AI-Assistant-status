@@ -1,0 +1,23 @@
+{
+  "name": "ai-agent-house",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local 2.5D Isometric Mission Control for Antigravity, Claude Code, and ChatGPT/Codex AI Agents",
+  "scripts": {
+    "dev:server": "node server/index.mjs",
+    "dev:web": "vite",
+    "build": "vite build",
+    "start": "node server/index.mjs",
+    "app": "node server/index.mjs --open-app"
+  },
+  "dependencies": {
+    "vue": "^3.5.13",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "typescript": "^5.7.3",
+    "vite": "^6.2.0"
+  }
+}
